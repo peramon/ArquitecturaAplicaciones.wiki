@@ -37,3 +37,20 @@
       * Módulo de calificaciones
       * Módulo de estadísticas
 
+### Casos de Uso
+* Registro
+
+  [![1.png](https://i.postimg.cc/x8CpkJ0V/1.png)](https://postimg.cc/cgpB2JgF)
+
+* Grupos
+
+  [![2.png](https://i.postimg.cc/1z3v7Vqn/2.png)](https://postimg.cc/NKZ85MbB)
+
+* Calificación
+
+  [![3.png](https://i.postimg.cc/v8V3Kscz/3.png)](https://postimg.cc/t79318dZ)
+
+* Estadisticas
+
+  [![4.png](https://i.postimg.cc/ncKTHGK9/4.png)](https://postimg.cc/7f6S97Wq)
+
