@@ -54,3 +54,5 @@
 
   [![4.png](https://i.postimg.cc/ncKTHGK9/4.png)](https://postimg.cc/7f6S97Wq)
 
+### Diagrama de clases
+[![Gesti-n-De-Calificaciones.png](https://i.postimg.cc/BnvfKyxk/Gesti-n-De-Calificaciones.png)](https://postimg.cc/GH6f0Xgx)
