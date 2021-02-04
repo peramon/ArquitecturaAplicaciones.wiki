@@ -58,3 +58,4 @@
 [![Gesti-n-De-Calificaciones.png](https://i.postimg.cc/BnvfKyxk/Gesti-n-De-Calificaciones.png)](https://postimg.cc/GH6f0Xgx)
 
 ### Modelo de datos
+![modelo de datos](https://cacoo.com/diagrams/yQhNNIDx20AoxCo8-8D768.png)
