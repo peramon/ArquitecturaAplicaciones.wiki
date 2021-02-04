@@ -56,3 +56,5 @@
 
 ### Diagrama de clases
 [![Gesti-n-De-Calificaciones.png](https://i.postimg.cc/BnvfKyxk/Gesti-n-De-Calificaciones.png)](https://postimg.cc/GH6f0Xgx)
+
+### Modelo de datos
