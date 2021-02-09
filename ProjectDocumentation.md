@@ -27,15 +27,13 @@
        5. RF5: El sistema mostrará de forma gráfica las notas de los estudiantes.
        6. RF6: El sistema mostrará las estadísticas generales del grupo.
        7. RF7: El sistema permitirá generar un reporte general de las calificaciones del grupo.
-       8. RF8: El sistema permitirá generar un reporte estadístico(promedio de los grupos, promedio más alto de los grupos, promedio más bajo, promedio 
-               de materias) de los diferentes grupos.
+
 
 ## Arquitectura
 ### Módulos
       * Módulo de registro
       * Módulo de gestión de grupos
       * Módulo de calificaciones
-      * Módulo de estadísticas
 
 ### Casos de Uso
 * Registro
@@ -50,12 +48,10 @@
 
   [![3.png](https://i.postimg.cc/v8V3Kscz/3.png)](https://postimg.cc/t79318dZ)
 
-* Estadisticas
 
-  [![4.png](https://i.postimg.cc/ncKTHGK9/4.png)](https://postimg.cc/7f6S97Wq)
 
 ### Diagrama de clases
-[![Gesti-n-De-Calificaciones.png](https://i.postimg.cc/BnvfKyxk/Gesti-n-De-Calificaciones.png)](https://postimg.cc/GH6f0Xgx)
+
 
 ### Modelo de datos
 ![modelo de datos](https://cacoo.com/diagrams/yQhNNIDx20AoxCo8-8D768-w1200-h900.png)
