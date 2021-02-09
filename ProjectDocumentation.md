@@ -57,10 +57,10 @@
 ![modelo de datos](https://cacoo.com/diagrams/yQhNNIDx20AoxCo8-8D768-w1200-h900.png)
 
 ### Título
-https://user-images.githubusercontent.com/20273017/107356125-6a8dff80-6a9e-11eb-8a99-df121baff9aa.png
+![](https://user-images.githubusercontent.com/20273017/107356125-6a8dff80-6a9e-11eb-8a99-df121baff9aa.png)
 
 ### Título
-https://user-images.githubusercontent.com/20273017/107356216-82fe1a00-6a9e-11eb-9126-d2f8e9631e8c.png
+![](https://user-images.githubusercontent.com/20273017/107356216-82fe1a00-6a9e-11eb-9126-d2f8e9631e8c.png)
 
 ### Título
-https://user-images.githubusercontent.com/20273017/107356235-8abdbe80-6a9e-11eb-86e5-99119d484308.png
+![](https://user-images.githubusercontent.com/20273017/107356235-8abdbe80-6a9e-11eb-86e5-99119d484308.png)
