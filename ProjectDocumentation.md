@@ -57,7 +57,7 @@
 ![modelo de datos](https://cacoo.com/diagrams/yQhNNIDx20AoxCo8-8D768-w1200-h900.png)
 
 ### Registro de docente
-![](https://user-images.githubusercontent.com/20273017/107356216-82fe1a00-6a9e-11eb-9126-d2f8e9631e8c.png)
+![Registro de docente](https://user-images.githubusercontent.com/20273017/107429539-07c65380-6af2-11eb-80a6-0d614ca7c29b.png)
 
 ### Grupos
 ![](https://user-images.githubusercontent.com/20273017/107356125-6a8dff80-6a9e-11eb-8a99-df121baff9aa.png)
